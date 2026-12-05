@@ -1,6 +1,6 @@
 # Farmàcia de l' AIGUA ( Lluís Espuis Morera )
 
-> Farmàcia a Carrer de l'Aigua, 156, Vilanova i la Geltrú. Farmàcia de l' AIGUA ( Lluís Espuis Morera ), amb atenció directa i telèfon de contacte.
+> Farmàcia a Carrer de l'Aigua, 156, , Vilanova i la Geltrú. Farmàcia de l' AIGUA ( Lluís Espuis Morera ), amb atenció directa i telèfon de contacte.
 
 Farmàcia · Vilanova i la Geltrú.
 
@@ -46,11 +46,11 @@ Trucar, explicar què cal i acordar quan es fa.
 
 ## Languages
 
-- [Català](https://farmaciadelaigualluisespuismorera.vilanovailageltru.info/) — default
-- [Español](https://farmaciadelaigualluisespuismorera.vilanovailageltru.info/es/)
-- [English](https://farmaciadelaigualluisespuismorera.vilanovailageltru.info/en/)
+- [Català](https://farmacia-de-l-aigua-lluis-espuis-morera.vilanovailageltru.info/) — default
+- [Español](https://farmacia-de-l-aigua-lluis-espuis-morera.vilanovailageltru.info/es/)
+- [English](https://farmacia-de-l-aigua-lluis-espuis-morera.vilanovailageltru.info/en/)
 
 ## Canonical
 
-- Home: https://farmaciadelaigualluisespuismorera.vilanovailageltru.info
-- Sitemap: https://farmaciadelaigualluisespuismorera.vilanovailageltru.info/sitemap.xml
+- Home: https://farmacia-de-l-aigua-lluis-espuis-morera.vilanovailageltru.info
+- Sitemap: https://farmacia-de-l-aigua-lluis-espuis-morera.vilanovailageltru.info/sitemap.xml

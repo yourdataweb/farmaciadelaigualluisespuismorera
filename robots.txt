@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://farmaciadelaigualluisespuismorera.vilanovailageltru.info/sitemap.xml
+Sitemap: https://farmacia-de-l-aigua-lluis-espuis-morera.vilanovailageltru.info/sitemap.xml
